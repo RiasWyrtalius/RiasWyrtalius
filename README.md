@@ -1,6 +1,6 @@
 ## aughhh 👋🐱
 <p>
-    I'm a third year IT student, enjoys game dev and web development. Planning to learn linux soon!
+    I'm a third year IT student, enjoys game dev and web development.
 </p>
 
 ### Languages & Tools
